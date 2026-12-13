@@ -23,10 +23,10 @@ make help
 2. Prepare env:
 
 ```bash
-cp .env.example .env
+cp .env .env.local
 ```
 
-Set `WEBHOOK_SECRET_STRIPE` (or the secret for the provider you use) for webhook signature generation and validation.
+`.env` is committed and holds placeholder defaults for Docker. Put your own values in `.env.local` (git-ignored): set `APP_SECRET`, `JWT_PASSPHRASE` and `WEBHOOK_SECRET_STRIPE` / `WEBHOOK_SECRET_ADYEN` (the secret for the provider you use) for webhook signature generation and validation.
 
 3. Start infrastructure:
 
